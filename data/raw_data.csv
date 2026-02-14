@@ -1,0 +1,9 @@
+transaction_id,sale_date,product_name,price,quantity,store_location
+T1001,2026-01-01,Gaming Laptop,1200,1,Hyderabad
+T1002,02/01/2026,Wireless Mouse,,2,Vijayawada
+T1003,2026-01-03, Mechanical Keyboard ,45,1,Vizag
+T1004,2026-01-04,Gaming Laptop,1200,nan,Hyderabad
+T1005,2026-01-05,Monitor,300,2,Guntur
+T1006,06-01-2026,Wireless Mouse,25,4,Vijayawada
+T1007,2026-01-07,Mechanical Keyboard,45,2,Vizag
+T1008,2026-01-08,Monitor,,1,Nellore
